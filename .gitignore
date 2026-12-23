@@ -1,0 +1,15 @@
+# UE4SS 运行时生成
+*.log
+ue4ss/UE4SS.log
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
+*.swp
+
+# 游戏 / 注入器本体（不要提交）
+dwmapi.dll
+d3d12.dll
+ue4ss/UE4SS.dll
